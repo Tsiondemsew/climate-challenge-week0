@@ -1,0 +1,17 @@
+# Environment
+venv/
+.env
+.python-version
+
+# Data
+data/
+*.csv
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE (if applicable, e.g., VS Code)
+.vscode/
+__pycache__/
+*.pyc
